@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Juego</title>
+  <link rel="stylesheet" href="/src/css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>¡Bienvenido al juego!</h1>
+  </header>
+
+
+
+  <div class="tablero">
+        <div class="casilla"></div>
+        <div class="casilla"></div>
+        <div class="casilla"></div>
+        <div class="casilla"></div>
+        <div class="casilla"></div>
+        <div class="casilla"></div>
+        <div class="casilla"></div>
+        <div class="casilla"></div>
+        <div class="casilla"></div>
+  </div>
+  <p>victorias X</p>
+  <p id="vicsX">0</p>
+  <p>victorias O</p>
+  <p id="vicsO">0</p>
+  <p> empate 
+    <hr>
+  </p>
+  <p id="emp"></p>  
+  <button id="reiniciar">Reiniciar</button>
+  <footer>
+    <p>Puntuación: <span id="puntuacion">0</span></p>
+  </footer>
+<button id="botonFacil">Fácil</button>
+<button id="botonDificil">Difícil</button>
+
+  <script src="../js/juego.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,95 @@
+.tablero{
+    display: grid;
+    grid-template-columns: repeat(3,100px);
+    grid-template-rows: repeat(3,100px);
+    width: 100%;
+   margin-left: 390px;
+   
+}
+.casilla{
+    border: 1px solid #E69DFB;
+    
+}
+/* ===== Reset o estilos globales ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Selectores por etiqueta ===== */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #ff689d;
+  background-image: url(../js/imagen/descarga.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 60%;
+  margin: 0 auto;
+
+}
+
+/* ===== Selectores por clase ===== */
+.container {
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  
+}
+
+/* ===== Selectores por id ===== */
+#header {
+  background: #007BFF;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* ===== Selectores combinados ===== */
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+}
+
+/* ===== Pseudo-clases ===== */
+a:hover {
+  color: yellow;
+}
+
+/* ===== Responsive (media queries) ===== */
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+  }
+}
+
+#reiniciar{
+  background-color:#161b33;
+  padding: 20px; ;
+  color: #fff;
+  width: 150px;
+  width: 60%;
+  margin: 0 auto;
+ width: 150px;
+  border-radius: 15px;
+}
+#botonFacil{
+  background-color: #a69cac;
+  padding: 20px;
+  color: #fff;
+  width: 150px;
+  margin: 0 auto;
+  border-radius: 15px;
+}
+
+#botonDificil{
+  background-color: #474973;
+  padding: 20px;
+  color: #fff;
+  width: 150px;
+  margin: 0 auto;
+  border-radius: 15px;
+}
